@@ -1,10 +1,10 @@
-# 📚 SmartLibrary - Kütüphane Yönetim Sistemi
+#  SmartLibrary - Kütüphane Yönetim Sistemi
 
 Bu proje, Java Programlama dili kullanılarak geliştirilmiş, **Nesne Yönelimli Programlama (OOP)** prensiplerine dayalı ve **SQLite** veritabanı entegrasyonuna sahip bir masaüstü konsol uygulamasıdır.
 
 Üniversite senaryosu baz alınarak; kitap takibi, öğrenci yönetimi ve ödünç alma/teslim etme süreçlerini yönetmek amacıyla tasarlanmıştır.
 
-## 🚀 Proje Özellikleri
+##  Proje Özellikleri
 
 * **OOP Prensipleri:** Kalıtım (Inheritance), Kapsülleme (Encapsulation) ve Kompozisyon (Composition) yapıları aktif olarak kullanılmıştır.
 * **Veritabanı Yönetimi:** Veriler `SQLite` veritabanında saklanır. Uygulama açıldığında veritabanı ve tablolar otomatik oluşturulur.
@@ -12,14 +12,14 @@ Bu proje, Java Programlama dili kullanılarak geliştirilmiş, **Nesne Yöneliml
 * **Repository Deseni:** Veritabanı işlemleri, ana koddan ayrılarak ilgili sınıflarda (BookRepository, StudentRepository vb.) yönetilmiştir.
 * **Güvenlik:** SQL Injection saldırılarına karşı `PreparedStatement` kullanılmıştır.
 
-## 🛠️ Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 
 * **Dil:** Java (JDK 17+)
 * **Veritabanı:** SQLite
 * **Kütüphane:** SQLite JDBC Driver
 * **IDE:** VS Code / IntelliJ IDEA / Eclipse
 
-## 📂 Sınıf Yapısı (Class Structure)
+##  Sınıf Yapısı (Class Structure)
 
 Proje aşağıdaki temel sınıflardan oluşur:
 
@@ -29,7 +29,7 @@ Proje aşağıdaki temel sınıflardan oluşur:
 4.  **Database:** SQLite bağlantısını kuran ve tabloları oluşturan yardımcı sınıf.
 5.  **Repository Sınıfları:** Her varlık (entity) için CRUD işlemlerini yöneten sınıflar.
 
-## 💻 Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma
 
 Projeyi kendi bilgisayarınızda çalıştırmak için şu adımları izleyin:
 
@@ -40,7 +40,7 @@ Projeyi kendi bilgisayarınızda çalıştırmak için şu adımları izleyin:
 4.  `SmartLibrary.java` dosyasını çalıştırın.
 5.  Veritabanı dosyası (`smartlibrary.db`) proje dizininde otomatik oluşturulacaktır.
 
-## 📋 Kullanım Menüsü
+##  Kullanım Menüsü
 
 Uygulama çalıştığında konsol üzerinden şu işlemler yapılabilir:
 1.  Kitap Ekleme / Listeleme
